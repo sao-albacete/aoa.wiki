@@ -1,0 +1,21 @@
+# Introducción
+Para poder desarrollar nuevas funcionalidades o analizar el comportamiento de la aplicación para resolución de errores, es importante poder hacer _debug_ en tiempo de ejecución, inspeccionar el contenido de variables y analizar el flujo de la aplicación. Para ello, vamos a ver los pasos necesarios para activar el modo _debug_ con [xdebug](https://xdebug.org/).
+
+# Instalar xdebug en Ubuntu
+Ejecutar el siguiente comando:
+<pre>sudo apt-get install php-xdebug</pre>
+
+Para comprobar que el módulo se ha instalado con éxito, puedes usar la función phpinfo() y comprobar que xdebug está presente.
+
+# Configurar xdebug
+Edita el fichero _/etc/php/5.6/apache2/conf.d/20-xdebug.ini_ añadiendo las siguientes lineas al final del fichero:
+<pre>
+xdebug.remote_host = localhost
+xdebug.remote_enable = 1
+xdebug.remote_port = 9000
+xdebug.remote_handler = dbgp
+xdebug.remote_mode = req
+</pre>
+
+# Configurar PHPStorm
+Ir a Settings -> Languages & Frameworks -> PHP. En el apartado CLI Interpreter pulsar en los tres puntos (...) Seleccionar /usr/bin/php y hacer click en Aceptar.
