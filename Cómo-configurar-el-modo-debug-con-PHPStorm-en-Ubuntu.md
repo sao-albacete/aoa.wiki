@@ -12,14 +12,18 @@ Ejecutar el comando:
 <pre>sudo phpenmod xdebug</pre>
 
 # Configurar xdebug
-Edita el fichero _/etc/php/5.6/apache2/conf.d/20-xdebug.ini_ añadiendo las siguientes lineas al final del fichero:
+Edita el fichero _/etc/php/5.6/mods-available/xdebug.ini_ añadiendo las siguientes lineas al final del fichero:
 <pre>
-xdebug.remote_host = localhost
 xdebug.remote_enable = 1
 xdebug.remote_port = 9000
-xdebug.remote_handler = dbgp
-xdebug.remote_mode = req
+xdebug.idekey = PHPSTORM
+xdebug.show_error_trace = 1
+xdebug.remote_autostart = 0
 </pre>
+
+# Reiniciar apache
+Ejecutar el comando:
+<pre>sudo service apache2 restart</pre>
 
 # Configurar PHPStorm
 Ir a Settings -> Languages & Frameworks -> PHP. En el apartado CLI Interpreter pulsar en los tres puntos (...) Seleccionar /usr/bin/php y hacer click en Aceptar.
