@@ -7,6 +7,10 @@ Ejecutar el siguiente comando:
 
 Para comprobar que el módulo se ha instalado con éxito, puedes usar la función phpinfo() y comprobar que xdebug está presente.
 
+# Habilitar el módulo xdebug
+Ejecutar el comando:
+<pre>sudo phpenmod xdebug</pre>
+
 # Configurar xdebug
 Edita el fichero _/etc/php/5.6/apache2/conf.d/20-xdebug.ini_ añadiendo las siguientes lineas al final del fichero:
 <pre>
