@@ -34,4 +34,4 @@ Pulsar el botón _Start Listening for PHP Debug Connections_
 Arrancar la aplicación y añadir lo siguiente al final de la URL ?XDEBUG_SESSION_START=1
 
 # Referencias
-https://www.youtube.com/watch?v=3idASlzGTg4
+[Debugging PHP on Linux with Xdebug and PHPStorm](https://www.youtube.com/watch?v=3idASlzGTg4)
