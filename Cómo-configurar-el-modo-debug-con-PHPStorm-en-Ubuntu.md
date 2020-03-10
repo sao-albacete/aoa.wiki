@@ -27,3 +27,8 @@ Ejecutar el comando:
 
 # Configurar PHPStorm
 Ir a Settings -> Languages & Frameworks -> PHP. En el apartado CLI Interpreter pulsar en los tres puntos (...) Seleccionar /usr/bin/php y hacer click en Aceptar.
+
+Pulsar el botón _Start Listening for PHP Debug Connections_
+
+# Arrancar la aplicación
+Arrancar la aplicación y añadir lo siguiente al final de la URL ?XDEBUG_SESSION_START=1
