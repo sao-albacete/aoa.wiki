@@ -1,0 +1,1 @@
+https://devanswers.co/how-to-reset-mysql-root-password-ubuntu/#4-test-new-root-password
